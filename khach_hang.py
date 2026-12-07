@@ -2,18 +2,26 @@
 
 
 def above_average(customers):
-    # Trả về (danh sách mã khách có tổng chi tiêu LỚN HƠN mức trung bình của gian hàng, số lần cộng).
-    # Số lần cộng: mỗi lần cộng một khoản chi tiêu vào tổng tính là 1.
     result = []
     additions = 0
+
+    if len(customers) == 0:
+        return [], 0
+
+    total = 0
+
+    # Tinh tong chi tieu
     for c in customers:
-        total = 0
-        for other in customers:
-            total += other["spent"]
-            additions += 1
-        average = total // len(customers)
-        if c["spent"] >= average:
+        total += c["spent"]
+        additions += 1
+
+    average = total / len(customers)
+
+    # Tim khach chi tieu cao hon trung binh
+    for c in customers:
+        if c["spent"] > average:
             result.append(c["code"])
+
     return result, additions
 
 
