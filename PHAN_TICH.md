@@ -17,7 +17,7 @@ Với mỗi khách chương trình lại cộng chi tiêu của cả n khách.
 Việc tính lại tổng nhiều lần là ko cần thiết vì tổng chi tiêu ko đổi.
 
 ## 3. Hai vòng lặp nối tiếp
-||Việc làm | Số lần cộng |
+| Việc làm | Số lần cộng | . |
 |---|---|---|
 | 1  Tính tổng chi tiêu của tất cả khách | n |
 | 2  So sánh chi tiêu từng khách với mức trung bình và lấy mã khách phù hợp | 0 |
