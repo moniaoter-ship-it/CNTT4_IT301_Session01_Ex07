@@ -19,8 +19,8 @@ Việc tính lại tổng nhiều lần là ko cần thiết vì tổng chi tiê
 ## 3. Hai vòng lặp nối tiếp
 | Vòng | Việc làm | Số lần cộng |
 |---|---|---|
-| 1 | Tính tổng chi tiêu của tất cả khách | n |
-| 2 | So sánh chi tiêu từng khách với mức trung bình và lấy mã khách phù hợp | 0 |
+| 1  Tính tổng chi tiêu của tất cả khách | n |
+| 2  So sánh chi tiêu từng khách với mức trung bình và lấy mã khách phù hợp | 0 |
 Big-O: O(n) có n lần cộng vì chỉ vòng lặp đầu thực hiện phép cộng
 
 ## 4. Gian hàng chưa có khách
